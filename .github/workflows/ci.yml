@@ -1,0 +1,33 @@
+name: M0 validation
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/init_env.py
+      - run: python -m venv backend/.venv
+      - run: backend/.venv/bin/python -m pip install -r backend/requirements-dev.lock
+      - run: backend/.venv/bin/python -m pip install --no-deps --no-build-isolation -e backend
+      - run: npm ci
+      - run: python scripts/check.py
+      - run: npx playwright install --with-deps chromium
+      - run: docker compose up --build -d --wait --wait-timeout 180
+      - run: python scripts/check.py --stack
+      - if: failure()
+        run: docker compose logs --no-color --tail 100
+      - if: always()
+        run: docker compose down
