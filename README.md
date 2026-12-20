@@ -7,7 +7,8 @@ the final decision. Synthetic demonstration data only at this stage.
 M0 contains real service health checks, a minimal setup page, local infrastructure, lint,
 tests, and a CI definition. It contains no customer cases, financial scores, metrics, agent
 workflow, authentication, or decision endpoints. M1 and later milestones are not implemented.
-No LLM API key is needed. No GitHub repository has been created.
+No LLM API key is needed. Source repository: [24adarshs/Verdicta](https://github.com/24adarshs/Verdicta)
+(private, created with the user's authorisation on 2026-12-21).
 
 Read the [approved PRD](docs/reference/Verdicta_PRD.pdf), [complete review](docs/PRD_SUMMARY.md),
 [architecture decisions](docs/DECISIONS.md), and [verification record](docs/M0_VERIFICATION.md).
@@ -69,8 +70,9 @@ tests. Linux uses `backend/.venv/bin/python`; Playwright CI installs browser sys
 `npm run test:e2e` alone can also inspect genuine degraded native-app states; only `--stack`
 requires all dependencies to be ready. A passing degraded-page smoke test is not proof of
 complete-stack health.
-The CI definition runs the same checks and starts a fresh Compose stack; remote CI awaits
-future repository creation. See the verification record for what actually ran locally.
+The CI definition runs the same checks and starts a fresh Compose stack on pushes and
+pull requests. Inspect hosted runs in [GitHub Actions](https://github.com/24adarshs/Verdicta/actions).
+See the verification record for what actually ran locally.
 
 ## Develop with hot reload
 

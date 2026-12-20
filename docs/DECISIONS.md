@@ -100,3 +100,13 @@ Docker could not bind host port 5432 on this Windows machine. Expose `POSTGRES_P
 (default 5432) so local development can select an available port without changing system
 settings or stopping unrelated services. Native `DATABASE_URL` must use the same host
 port; containers continue to use postgres:5432. Record the actual local port in verification.
+
+## 011 - Authorised GitHub repository (2026-12-21)
+The user explicitly requested a repository under `24adarshs` and upload of everything built
+so far, overriding the earlier prohibition on remote repository creation. Create
+`https://github.com/24adarshs/Verdicta` as private because public visibility was not requested.
+Push the existing verified M0 history and this documentation update using the saved GitHub
+sign-in. Keep local `.env`, credentials, dependencies, generated output, and scratch files
+excluded. The approved reference PRD is part of the project source and is included.
+M1 remains unauthorised. The M0 verification record preserves its original verification date;
+repository publication does not imply that subsequent hosted CI has passed.
