@@ -110,3 +110,9 @@ sign-in. Keep local `.env`, credentials, dependencies, generated output, and scr
 excluded. The approved reference PRD is part of the project source and is included.
 M1 remains unauthorised. The M0 verification record preserves its original verification date;
 repository publication does not imply that subsequent hosted CI has passed.
+
+## 012 - Public visibility authorised (2026-12-21)
+The user explicitly requested making `24adarshs/Verdicta` public. Change its visibility
+to public and verify unauthenticated access through GitHub. Source exclusions and
+milestone scope continue to apply. A repository can be found in the profile's Repositories
+tab; the Overview's popular/pinned repositories are not an exhaustive repository list.

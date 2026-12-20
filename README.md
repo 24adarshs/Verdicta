@@ -8,7 +8,7 @@ M0 contains real service health checks, a minimal setup page, local infrastructu
 tests, and a CI definition. It contains no customer cases, financial scores, metrics, agent
 workflow, authentication, or decision endpoints. M1 and later milestones are not implemented.
 No LLM API key is needed. Source repository: [24adarshs/Verdicta](https://github.com/24adarshs/Verdicta)
-(private, created with the user's authorisation on 2026-12-21).
+(public, created and made public with the user's authorisation on 2026-12-21).
 
 Read the [approved PRD](docs/reference/Verdicta_PRD.pdf), [complete review](docs/PRD_SUMMARY.md),
 [architecture decisions](docs/DECISIONS.md), and [verification record](docs/M0_VERIFICATION.md).
